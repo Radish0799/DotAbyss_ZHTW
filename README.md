@@ -1,6 +1,6 @@
 # [繁中討論群](https://discord.gg/epKAhCpd7c)
 
-[![加入 Discord 繁中討論群](https://img.shields.io/badge/Discord-%E9%BB%9E%E6%88%91%E5%8A%A0%E5%85%A5-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epKAhCpd7c)
+[![加入 Discord 繁中討論群](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FepKAhCpd7c%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=Discord&suffix=%20%E4%BA%BA%E5%9C%A8%E7%B7%9A&style=for-the-badge&logo=discord&logoColor=white&color=5865F2)](https://discord.gg/epKAhCpd7c)
 
 ---
 
