@@ -1,4 +1,4 @@
-# 💬 [繁中討論群](https://discord.gg/epKAhCpd7c)
+# [繁中討論群](https://discord.gg/epKAhCpd7c)
 
 [![加入 Discord 繁中討論群](https://img.shields.io/badge/Discord-%E9%BB%9E%E6%88%91%E5%8A%A0%E5%85%A5-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/epKAhCpd7c)
 
