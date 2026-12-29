@@ -1,3 +1,5 @@
+繁中討論群：https://discord.gg/epKAhCpd7c
+
 # DotAbyssHook-frida
 
 《ドットアビスX》FANZA Android 版的非官方繁體中文翻譯 Hook。
